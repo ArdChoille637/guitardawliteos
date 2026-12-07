@@ -55,3 +55,6 @@ Bare-metal **Raspberry Pi 5** loop recorder / guitarist workbench. I²S audio (P
 
 ## Build foundation (pinned)
 Circle `develop` @ `22722a7` · `RASPPI=5` → `kernel_2712.img` · FatFs R0.16 (`addon/fatfs`) · YIN clean-room.
+
+## License
+Firmware and software: **GPL-3.0-or-later**. Hardware design, including the `kicad/` scripts: **CERN-OHL-S-2.0**. Documentation: **CC-BY-SA-4.0**. Which files fall under which, and third-party notices: **[LICENSING.md](LICENSING.md)**.
